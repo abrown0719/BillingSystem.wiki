@@ -20,7 +20,17 @@ Login will prompt you to enter a username and password. If they are valid you wi
 
 # Home Screen
 
-Once you are successfully logged in, you the Home Screen will be displayed. Here, you can choose the operation to perform.
+![Home Screen](https://github.com/abrown0719/BillingSystem/blob/master/imgWiki/home.jpg)
+
+The home screen dispays a number of operations. Once you finish any operation, you will be brought back to this screen. If you are an admin user, you will also see a user handling button. Click below to explore the possible operations.
+
+* Add Product
+* Delete Product
+* Update Product
+* Billing
+* Search
+* Stock Statements
+* User Handling
 
 # Add Product
 
