@@ -35,13 +35,5 @@ The home screen dispays a number of operations. Once you finish any operation, y
 * [Update Product](./Update-Product)
 * [Billing](./Billing)
 * [Search](./Search)
-* Stock Statements
-* User Handling
-
-## Stock Statement
-
-When you click on the **Stock Statement** button on the Home screen, you will get a message saying that the Stock statement generation has started. Click on **OK** to start the generation. You will get a message saying that the generation is complete. Keep the application open until you get this message.
-
-# User Handling (Admin only)
-
-When an admin is logged in, an extra button appears on the Home Screen, the **User Handling** button. When this button is clicked, the User Handling Screen is shown. Click on the buttons to perform the corresponding tasks.
+* [Stock Statements](./Stock-Statement)
+* [User Handling](./User-Handling)
