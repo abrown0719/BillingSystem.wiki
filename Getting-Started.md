@@ -1,10 +1,16 @@
 # Before we begin
 
-This application creates some files. It is best if this application is run in a directory dedicated for this application. 
+Download the application [here](https://github.com/BBloggsbott/BillingSystem/releases/tag/v1.0.0).
+
+This application generates a number of internal files. So before we set up the application, create a folder somewhere in your file system and download the .jar file into that folder.
 
 # First Run
 
-When the application is run for the first time, it starts with a set up. You will have to enter a **username**, **password**, **name**, **GMail EmailID**, and the **Company details**. A user is uniquely identified by the **username**. When these details are entered, the set up continues. The details you entered are used to create a user with admin priviliges. The Email ID isused to connect to ```smtp.gmail.com``` to send emails. When the set up is completed, a login screen will appear.
+When the application is run for the first time, it will begin with a set-up screen.
+
+You will have to enter a **username**, **password**, **name**, **GMail EmailID**, and the **Company details**. 
+
+A user is uniquely identified by the **username**. When these details are entered, the set up continues. The details you entered are used to create a user with admin priviliges. The Email ID isused to connect to ```smtp.gmail.com``` to send emails. When the set up is completed, a login screen will appear.
 
 # Login
 
