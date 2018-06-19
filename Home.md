@@ -1,5 +1,5 @@
 # Billing System
 
-This is a **Billing System** application. It can handle large stores but is best suited for small stores. It requires Java 8 to run. 
+Welcome! This program is a lightweight and easy to use billing system meant for small businesses and small applications. It's easy to use, easy to understand and lightweight for those small business owners who don't have time or need for larger and expensive applications. 
 
-Please read the [Instructions](https://github.com/BBloggsbott/BillingSystem/wiki/Instructions) before using the application.
+This wiki is designed as a step-by-step process to understand how to use the application. So [lets get started!](https://github.com/abrown0719/BillingSystem/wiki/Getting Started)
