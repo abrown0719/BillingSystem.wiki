@@ -27,7 +27,7 @@ The home screen dispays a number of operations. Once you finish any operation, y
 * [Add Product](./Add-Product)
 * [Delete Product](./Delete-Product)
 * [Update Product](./Update-Product)
-* Billing
+* [Billing](./Billing)
 * Search
 * Stock Statements
 * User Handling
