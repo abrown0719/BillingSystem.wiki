@@ -10,11 +10,13 @@ When the application is run for the first time, it will begin with a set-up scre
 
 You will have to enter a **username**, **password**, **name**, **GMail EmailID**, and the **Company details**. 
 
-A user is uniquely identified by the **username**. When these details are entered, the set up continues. The details you entered are used to create a user with admin privileges. The Email ID isused to connect to ```smtp.gmail.com``` to send emails. When the set up is completed, a login screen will appear.
+The details entered create the first user, with admin privileges. When the set up is completed, a login screen will appear.
 
 # Login
 
-The login screen will require you to enter your username and password. Fill the fields with the correct details and click on Login to continue.
+![Login Screen](https://github.com/abrown0719/BillingSystem/blob/master/imgWiki/login.jpg)
+
+Login will prompt you to enter a username and password. If they are valid you will be brought to the home screen.
 
 # Home Screen
 
