@@ -35,5 +35,5 @@ The home screen dispays a number of operations. Once you finish any operation, y
 * [Update Product](./Update-Product)
 * [Billing](./Billing)
 * [Search](./Search)
-* [Stock Statements](./Stock-Statement)
+* [Stock Statement](./Stock-Statement)
 * [User Handling](./User-Handling)
