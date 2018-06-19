@@ -10,7 +10,7 @@ When the application is run for the first time, it will begin with a set-up scre
 
 You will have to enter a **username**, **password**, **name**, **GMail EmailID**, and the **Company details**. 
 
-A user is uniquely identified by the **username**. When these details are entered, the set up continues. The details you entered are used to create a user with admin priviliges. The Email ID isused to connect to ```smtp.gmail.com``` to send emails. When the set up is completed, a login screen will appear.
+A user is uniquely identified by the **username**. When these details are entered, the set up continues. The details you entered are used to create a user with admin privileges. The Email ID isused to connect to ```smtp.gmail.com``` to send emails. When the set up is completed, a login screen will appear.
 
 # Login
 
