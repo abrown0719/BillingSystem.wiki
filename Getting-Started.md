@@ -25,7 +25,7 @@ Login will prompt you to enter a username and password. If they are valid you wi
 The home screen dispays a number of operations. Once you finish any operation, you will be brought back to this screen. If you are an admin user, you will also see a user handling button. Click below to explore the possible operations.
 
 * [Add Product](./Add-Product)
-* [Delete Product](https://github.com/abrown0719/BillingSystem/wiki/Delete-Product)
+* [Delete Product](./Delete-Product)
 * Update Product
 * Billing
 * Search
